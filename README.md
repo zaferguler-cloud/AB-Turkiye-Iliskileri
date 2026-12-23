@@ -17,6 +17,7 @@ Bu sayfada **SBF 305 Avrupa Birliği ve Türkiye İlişkileri** dersinin materya
 | [AP_Siyasi_Gruplar.pptx](AP_Siyasi_Gruplar.pptx) | Avrupa Parlamentosu siyasi grupları |
 | [COMECON_Sunumu.pptx](COMECON_Sunumu.pptx) | COMECON |
 | [EU_Law_Architecture.pptx](EU_Law_Architecture.pptx) | AB hukukunun yapısı |
+| [AB_Uyum_Reformlari_1999_2012.pdf](AB_Uyum_Reformlari_1999_2012.pdf) | Adaylıktan sonra Türkiye'nin AB uyum reformları: Anayasa değişiklikleri, uyum paketleri ve temel kanunlar (1999–2012) |
 | [Made_in_Europe_ve_Turkiye_Sunum.pdf](Made_in_Europe_ve_Turkiye_Sunum.pdf) | “Made in Europe”: AB kamu alımlarında Avrupa tercihi ve Türkiye (16 Aralık 2026) |
 
 ## Okuma ve Çalışma Materyalleri
